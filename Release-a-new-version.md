@@ -27,3 +27,28 @@ github-release upload -u nextcloud -r deck -t v0.3.1 -n deck.tar.gz -f build/art
 ```
 krankerl publish https://github.com/nextcloud/deck/releases/download/v0.3.1/deck.tar.gz  
 ```
+
+## Release PR template
+
+```
+## Backports
+
+- [ ] ...
+
+## Translations
+
+- [ ] ...
+
+## Release
+
+- [ ] Update changelog
+- [ ] Build test release
+- [ ] Tested on 
+  - [ ] Nextcloud 12
+  - [ ] Nextcloud 13
+  - [ ] Nextcloud 14
+- [ ] Merge
+- [ ] Build final release
+- [ ] Publish release
+- [ ] Upload to the app store
+```
