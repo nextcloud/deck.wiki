@@ -41,6 +41,7 @@ krankerl publish https://github.com/nextcloud/deck/releases/download/v0.3.1/deck
 
 ## Release
 
+- [ ] Set proper Nextcloud versions in info.xml
 - [ ] Update changelog
 - [ ] Build test release
 - [ ] Tested on 
