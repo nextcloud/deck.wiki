@@ -45,9 +45,9 @@ krankerl publish https://github.com/nextcloud/deck/releases/download/v0.3.1/deck
 - [ ] Update changelog
 - [ ] Build test release
 - [ ] Tested on 
-  - [ ] Nextcloud 12
   - [ ] Nextcloud 13
   - [ ] Nextcloud 14
+  - [ ] Nextcloud 15
 - [ ] Merge
 - [ ] Build final release
 - [ ] Publish release
